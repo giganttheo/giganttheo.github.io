@@ -10,8 +10,14 @@ layout: default
     {% include post-date.html %}
   {% endif %}
   {% if page.image %}
+    {% assign hero_image = page.image %}
+    {% if hero_image contains '://' or hero_image contains '/' %}
+      {% assign hero_image = hero_image %}
+    {% else %}
+      {% assign hero_image = site.github.url | append: '/assets/img/' | append: hero_image %}
+    {% endif %}
     <div class="featured-image">
-      <img src="{{ site.github.url }}/assets/img/{{ page.image }}">
+      <img src="{{ hero_image }}">
     </div>
   {% endif %}
   <article>

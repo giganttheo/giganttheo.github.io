@@ -4,7 +4,7 @@ title: "Give Shakespeare Infinite Monkeys; Anatomy of Slop"
 author: Théo Gigant
 use_math: false
 category: ai creativity
-image: chimpanzee-typewriter.jpg
+image: /assets/img/chimpanzee-typewriter.jpg
 ---
 
 *Illustration: An AI agent, probably not writing Hamlet (New York Zoological Society, 1906, public domain)*
