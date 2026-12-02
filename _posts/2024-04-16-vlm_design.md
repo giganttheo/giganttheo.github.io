@@ -4,7 +4,7 @@ title: "Design choices for Vision-Language Models in 2024"
 author: Théo Gigant
 use_math: true
 category: multimodal nlp
-image: holzer.jpg
+image: /assets/img/holzer.jpg
 ---
 
 *Illustration: Truisms (Jenny Holzer, 1977–79)*

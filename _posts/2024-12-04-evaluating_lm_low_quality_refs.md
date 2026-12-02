@@ -4,7 +4,7 @@ title: "On navigating with a faulty compass; Evaluating Language Models with Low
 author: Théo Gigant
 use_math: true
 category: nlp evaluation
-image: and-we-continue-fishing-1922.jpg
+image: /assets/img/and-we-continue-fishing-1922.jpg
 ---
 
 *Illustration: And we continue fishing (Nicholas Roerich, 1922)*

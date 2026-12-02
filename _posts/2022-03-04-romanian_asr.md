@@ -4,7 +4,7 @@ title: Introduction to State-Of-The-Art Speech Recognition Techniques
 author: Théo Gigant
 use_math: true
 category: speech-recognition
-image: portrait-of-a-scribe.jpg
+image: /assets/img/portrait-of-a-scribe.jpg
 ---
 
 *Illustration: Portrait of a Scribe (Bartolomeo Passerotti, 1560)*

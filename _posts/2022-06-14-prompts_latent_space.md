@@ -4,7 +4,7 @@ title: "Language Models' Language: Prompts & Latent Spaces"
 author: Théo Gigant
 use_math: true
 category: nlp
-image: tower-babel.jpg
+image: /assets/img/tower-babel.jpg
 ---
 
 *Illustration: The Tower of Babel (Bruegel, 1563)*

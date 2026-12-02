@@ -4,7 +4,7 @@ title: "Multimodal Graphs: modeling complex structures"
 author: Théo Gigant
 use_math: true
 category: multimodal graph
-image: catalan-landscape.jpg
+image: /assets/img/catalan-landscape.jpg
 ---
 
 *Illustration: The Hunter (Catalan Landscape) (Joan Miró, 1924)*
